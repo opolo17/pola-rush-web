@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #02020a;
+  --fg: #f4f7ff;
+  --muted: #8a93a8;
+  --cyan: #00ffff;
+  --red: #ff0044;
+  --line: rgba(255, 255, 255, 0.08);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-cyan: var(--cyan);
+  --color-red: var(--red);
+  --color-line: var(--line);
+  --font-display: var(--font-orbitron);
+  --font-body: var(--font-space-grotesk);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@keyframes float-glow {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 0.9;
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes grid-drift {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 0 80px;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.anim-fade-up {
+  animation: fade-up 0.8s ease-out both;
+}
+
+.anim-fade-up-delay {
+  animation: fade-up 0.9s ease-out 0.15s both;
+}
+
+.anim-fade-up-delay-2 {
+  animation: fade-up 1s ease-out 0.3s both;
+}
+
+.neon-grid {
+  background-image:
+    linear-gradient(rgba(0, 255, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 0, 68, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+  animation: grid-drift 18s linear infinite;
+  mask-image: linear-gradient(to bottom, black 20%, transparent 85%);
+}
+
+.glow-orb {
+  animation: float-glow 5s ease-in-out infinite;
+}
