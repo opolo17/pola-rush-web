@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LangToggle } from "@/components/LangToggle";
 import {
   homePath,
   otherLocale,
@@ -24,12 +25,10 @@ export function PrivacyPage({
           >
             ← POLA RUSH
           </Link>
-          <Link
+          <LangToggle
+            locale={locale}
             href={privacyPath(otherLocale(locale))}
-            className="rounded-full border border-white/20 px-3 py-1 text-xs font-semibold tracking-wide text-muted transition hover:border-cyan hover:text-cyan"
-          >
-            {t.langLabel}
-          </Link>
+          />
         </div>
 
         <h1 className="mt-8 font-[family-name:var(--font-orbitron)] text-3xl font-bold tracking-wide md:text-4xl">

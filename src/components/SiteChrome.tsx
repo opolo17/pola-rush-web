@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LangToggle } from "@/components/LangToggle";
 import {
   homePath,
   otherLocale,
@@ -38,12 +39,7 @@ export function SiteHeader({
         >
           {t.navContact}
         </a>
-        <Link
-          href={langHref ?? homePath(next)}
-          className="rounded-full border border-white/20 px-3 py-1 text-xs font-semibold tracking-wide transition hover:border-cyan hover:text-cyan"
-        >
-          {t.langLabel}
-        </Link>
+        <LangToggle locale={locale} href={langHref ?? homePath(next)} />
       </nav>
     </header>
   );
@@ -62,13 +58,14 @@ export function SiteFooter({
         <p>
           © {new Date().getFullYear()} {t.footerCopy}
         </p>
-        <div className="flex flex-wrap gap-5">
+        <div className="flex flex-wrap items-center gap-5">
           <Link href={privacyPath(locale)} className="hover:text-fg">
             {t.navPrivacy}
           </Link>
-          <Link href={homePath(otherLocale(locale))} className="hover:text-fg">
-            {t.langLabel}
-          </Link>
+          <LangToggle
+            locale={locale}
+            href={homePath(otherLocale(locale))}
+          />
           <a href="mailto:opolo021@gmail.com" className="hover:text-fg">
             opolo021@gmail.com
           </a>
