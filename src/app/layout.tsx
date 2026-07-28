@@ -17,7 +17,7 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   title: "POLA RUSH — Attract or Repel",
   description:
-    "Attract or Repel! Master N & S polarities in a high-speed neon arcade game by Opolo.",
+    "Attract or Repel! Master N & S polarities in a high-speed neon arcade game by Kyounghoon Han / Opolo.",
   metadataBase: new URL("https://pola-rush-web.vercel.app"),
   openGraph: {
     title: "POLA RUSH",
