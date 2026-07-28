@@ -23,7 +23,7 @@ export default function PrivacyPage() {
         <p className="mt-4 text-sm text-muted">
           Effective date: July 29, 2026
           <br />
-          Operator: Opolo
+          Operator: Kyunghun Han (한경훈) / Opolo
           <br />
           Contact:{" "}
           <a className="text-cyan hover:underline" href="mailto:opolo021@gmail.com">
@@ -34,8 +34,8 @@ export default function PrivacyPage() {
         <div className="prose-privacy mt-10 space-y-8 text-[15px] leading-relaxed text-fg/90">
           <p>
             This Privacy Policy explains how the mobile game{" "}
-            <strong>POLA RUSH</strong> (“the App”), developed by Opolo, handles
-            information.
+            <strong>POLA RUSH</strong> (“the App”), developed by Kyunghun Han
+            (한경훈) / Opolo, handles information.
           </p>
 
           <section>
@@ -116,9 +116,9 @@ export default function PrivacyPage() {
               3. Sharing
             </h2>
             <p className="mt-3 text-muted">
-              Opolo does not sell your personal information. Advertising and
-              measurement processing is handled under the policies of providers
-              such as Google.
+              Opolo (Kyunghun Han) does not sell your personal information.
+              Advertising and measurement processing is handled under the
+              policies of providers such as Google.
             </p>
           </section>
 
@@ -176,7 +176,7 @@ export default function PrivacyPage() {
               8. Contact
             </h2>
             <p className="mt-3 text-muted">
-              Opolo · POLA RUSH
+              Kyunghun Han (한경훈) / Opolo · POLA RUSH
               <br />
               Email:{" "}
               <a

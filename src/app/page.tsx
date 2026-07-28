@@ -186,7 +186,7 @@ export default function HomePage() {
       <footer className="border-t border-line px-6 py-10 text-sm text-muted md:px-10">
         <div className="mx-auto flex max-w-6xl flex-col gap-4 md:flex-row md:items-center md:justify-between">
           <p>
-            © {new Date().getFullYear()} Opolo · POLA RUSH
+            © {new Date().getFullYear()} Kyunghun Han (Opolo) · POLA RUSH
           </p>
           <div className="flex flex-wrap gap-5">
             <Link href="/privacy" className="hover:text-fg">
