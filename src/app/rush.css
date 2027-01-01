@@ -69,3 +69,9 @@
 .rush footer{font-size:13px;gap:12px}.rush footer span{flex-basis:100%}
 }
 @media(prefers-reduced-motion:reduce){.rush *{transition:none!important;scroll-behavior:auto!important}}
+.rush .beatBanner{display:flex;gap:22px;align-items:center;flex-wrap:wrap;padding:22px 28px;margin-top:32px;border:1px solid #46f6ff54;border-radius:18px;background:linear-gradient(112deg,#093041d9,#080a1499),url(/space.webp) center/cover}
+.beatBanner span{color:var(--ice);font:800 12px var(--font-orbitron);letter-spacing:1.6px}
+.beatBanner strong{font-size:23px;letter-spacing:-.04em}
+.beatBanner b{margin-left:auto;font-size:15px}
+.rush .beatBanner:hover{border-color:var(--ice)}
+@media(max-width:660px){.rush .beatBanner{padding:20px;gap:6px}.beatBanner span{width:100%}.beatBanner strong{font-size:19px}.beatBanner b{font-size:13px}}

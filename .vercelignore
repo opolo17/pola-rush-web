@@ -1,0 +1,5 @@
+.event-data/
+.env*
+.git/
+tests/
+*.tsbuildinfo

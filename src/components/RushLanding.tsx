@@ -8,7 +8,7 @@ import { homePath, otherLocale, privacyPath, type Locale } from "@/lib/i18n";
 const store = "https://play.google.com/store/apps/details?id=com.polarush.pola_rush";
 
 
-function Play({ locale, placement }: {locale: Locale; placement: string}) {
+export function Play({ locale, placement }: {locale: Locale; placement: string}) {
   return <a className="playBtn" href={store + "&hl=" + locale + "&utm_source=website&utm_campaign=arcade_" + locale + "&utm_content=" + placement}>
     <svg width="27" height="30" viewBox="0 0 28 30" aria-hidden="true">
       <path fill="#00bfff" d="M2 2L15 15 2 28Z"/><path fill="#00dc91" d="M3 1L20 10 15 15Z"/>
@@ -48,7 +48,7 @@ export function RushLanding({locale}: {locale: Locale}) {
   return <main className="rush" lang={locale}>
     <header className="rWidth rTop">
       <a href="#start" className="rLogo">POLA <span>RUSH</span></a>
-      <nav><a href="#modes">{ko?"게임 소개":"How to play"}</a><a href="#screens">{ko?"게임 화면":"Screenshots"}</a></nav>
+      <nav><a href="#modes">{ko?"게임 소개":"How to play"}</a><a href="#screens">{ko?"게임 화면":"Screenshots"}</a><Link href={ko?"/ko/event":"/event"}>{ko?"이벤트":"Challenge"}</Link></nav>
       <Link className="rLanguage" href={homePath(otherLocale(locale))} hrefLang={ko?"en":"ko"} aria-label={ko?"Switch to English":"한국어로 전환"}><span className={!ko?"current":""}>EN</span><span className={ko?"current":""}>KO</span></Link>
     </header>
     <section id="start" className="rHero">
@@ -62,6 +62,11 @@ export function RushLanding({locale}: {locale: Locale}) {
         <div className="rArtwork" aria-hidden="true"><Image src="/poles.webp" alt="" width={900} height={610} unoptimized priority /></div>
       </div>
     </section>
+    <Link className="rWidth beatBanner" href={ko?"/ko/event":"/event"}>
+      <span>TEAM CHALLENGE</span><strong>{ko?"개발자를 이겨라":"Beat the Dev"}</strong>
+      <b>{ko?"이벤트 보기":"View event"} →</b>
+    </Link>
+
     <section className="rWidth gallery" id="screens">
       <div className="rHeading"><h2>{ko?"게임 화면":"In the game"}</h2>{arrows()}</div>
       <div className="rRail" ref={rail}>{captions.map((text,i)=>
@@ -110,4 +115,3 @@ export function RushLanding({locale}: {locale: Locale}) {
     <footer className="rWidth"><span>© Opolo · POLA RUSH</span><Link href={privacyPath(locale)}>{ko?"개인정보처리방침":"Privacy policy"}</Link><a href="mailto:opolo021@gmail.com">{ko?"문의":"Contact"}</a></footer>
   </main>;
 }
-
